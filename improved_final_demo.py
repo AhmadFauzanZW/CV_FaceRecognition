@@ -281,7 +281,7 @@ class ImprovedFaceRecognitionDemo:
     
     def init_database(self):
         """Initialize database"""
-        self.db_path = "high_accuracy_faces.db"
+        self.db_path = "registered_faces.db"
         
         conn = sqlite3.connect(self.db_path)
         cursor = conn.cursor()
